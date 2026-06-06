@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+*.db
+*.sqlite3
+instance/
+
+# Environments (just in case you make one inside this folder later)
+env/
+venv/

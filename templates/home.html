@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Home - FLASK{% endblock %}
+
+{% block content %}
+    <div class="header">
+        <h1 class="title">FLASK</h1>
+        <p class="subtitle">Raising a New Generation of Leaders</p>
+    </div>
+
+    <div style="text-align: center; margin-bottom: 32px;">
+        <p style="color: var(--text-secondary); font-size: 15px; line-height: 1.6; margin-bottom: 24px;">
+          Master Flask by building real-world web applications through hands-on learning. This platform is designed to strengthen your development skills, encourage practical thinking, and prepare you for modern software engineering. Learn, build.
+        </p>
+
+        <div style="background: rgba(255, 255, 255, 0.03); padding: 16px; border-radius: 12px; border: 1px solid var(--border); text-align: left;">
+            <ul style="list-style: none; padding: 0; margin: 0; color: var(--text-primary); font-size: 14px;">
+                <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                    <span style="font-size: 15px; margin-right: 10px;">🧩</span> 
+                    <span><strong>Jinja:</strong> transforming structure into dynamic ideas, connecting logic and design across technology, engineering, and business.</span>
+                </li>
+                <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                    <span style="font-size: 15px; margin-right: 10px;">🛣️</span> 
+                    <span><strong>Route:</strong> each URL guiding users to meaningful destinations.”</span>
+                </li>
+                <li style="display: flex; align-items: center;">
+                    <span style="font-size: 18px; margin-right: 10px;">🔄</span> 
+                    <span><strong>Request/Response:</strong> Listening, processing, and responding with precision</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <button class="button" onclick="window.location.href='/signup'">Start Application</button>
+
+    <div class="switch-link">
+        Current Eagle? <a href="/login">Access Portal</a>
+    </div>
+{% endblock %}

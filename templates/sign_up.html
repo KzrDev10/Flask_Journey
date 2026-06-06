@@ -1,0 +1,41 @@
+{%extends "base.html"%}
+
+{%block title%}Sign Up - Auth Portal{%endblock%}
+
+{%block content%}
+
+    <div class="header">
+        <h1 class="title">Create Account</h1>
+        <p class="subtitle">Join us to get started</p>
+    </div>
+
+    <form action="/signup" method="POST">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="username" placeholder="Mr Flask" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="••••••••" required>
+        </div>
+
+        <div class="form-group">
+            <label for="confirm_password">Confirm Password</label>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="••••••••" required>
+        </div>
+
+        <button type="submit" class="button">Sign Up</button>
+    </form>
+
+    <div class="switch-link">
+        Already have an account? <a href="/login">Log in</a>
+
+    </div>
+
+{%endblock%}
